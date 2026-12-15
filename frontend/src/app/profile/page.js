@@ -13,7 +13,7 @@ const Profile = () => {
                         <Image src="/images/profile.jpg" layout="fill" className="object-cover"/>
                     </div>
                     <div className="py-5 px-4 basis-3/4 flex flex-col gap-4">
-                        <h2 className="text-2xl font-bold">Hassan's Stats</h2>
+                        <h2 className="text-2xl font-bold">Hassan&apos;s Stats</h2>
                         <div className="flex flex-col  md:flex-row md:justify-between md:gap-14 lg:gap-24">
                             <div className="flex flex-col gap-2 w-full">
                                 <h3 className="text-xl text-accentPurple font-semibold">Travel Stats</h3>

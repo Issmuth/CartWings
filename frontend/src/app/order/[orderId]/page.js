@@ -21,7 +21,7 @@ const OrderDetails = () => {
             <div className="glass w-full border-2 border-white rounded-xl px-3 py-5 flex flex-col gap-3 flex-1 basis-[65%] md:px-5">
                 <div className="flex justify-between items-end">
                     <div>
-                        <h1 className="text-2xl font-semibold">Macbook Air 13,13"</h1>
+                        <h1 className="text-2xl font-semibold">Macbook Air 13,13&quot;</h1>
                         <p className="text-lg">Paris to New York</p>
                     </div>
                     <a href="#" className="text-accentGreen">Buy it here</a>

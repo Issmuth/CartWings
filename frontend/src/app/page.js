@@ -144,7 +144,7 @@ export default function Home() {
                     role="region"
                     aria-hidden="true">
                     <p className='ml-[4rem] font-secondary translate-y-8 opacity-0 group-has-[[aria-expanded="true"]]:translate-y-0 group-has-[[aria-expanded="true"]]:opacity-100 group-has-[[aria-expanded="true"]]:transition-all group-has-[[aria-expanded="true"]]:delay-500 group-has-[[aria-expanded="true"]]:duration-500'>
-                      As travelers approach, they'll bid you offers, starting from your initial proposal when placing your order.
+                      As travelers approach, they&apos;ll bid you offers, starting from your initial proposal when placing your order.
                       You can then negotiate to secure the best deal possible.
                     </p>
                     <img className='absolute brightness-[30%] inset-0 object-cover w-full h-full -z-10 group-has-[[aria-expanded="true"]]:brightness-[30%] transition-[filter] mix-blend-luminosity' src="/images/orderAcc2.jpg" />

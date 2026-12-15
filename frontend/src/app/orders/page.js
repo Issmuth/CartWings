@@ -271,7 +271,7 @@ const Orders = () => {
                                 <h1 className="mb-2">234 Results</h1>
                                 <div className="flex flex-col gap-4">
                                     {sampleOrders.map((order) => {
-                                        return <OrderCard {...order} />
+                                        return <OrderCard key={order.id} {...order} />
                                     })}
                                 </div>
                             </>

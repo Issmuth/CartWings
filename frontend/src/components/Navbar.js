@@ -1,5 +1,6 @@
 'use client';
 import Image from "next/image";
+import Link from "next/link";
 import { useState } from "react";
 
 const Navbar = () => {
@@ -48,16 +49,16 @@ const Navbar = () => {
     return (
         <nav className="fixed inset-0 z-10 h-fit bg-white flex flex-col py-5 md:py-0">
             <div className="flex justify-between items-center w-full border-b-[1px] px-5 pb-4 md:border-none md:px-24 md:py-3">
-                <a href="/">
+                <Link href="/">
                     <picture>
                         <source srcSet='/images/logo-small.png' media='(max-width: 767.98px)' />
                         <source srcSet='/images/logo.png' media='(min-width: 768px)' />
                         <Image src='/images/logo.png' alt='cart-wings logo' width={792} height={201} className='h-10 w-auto' />
                     </picture>
-                </a>
+                </Link>
                 <ul className="hidden md:flex justify-center mt-3 gap-6 text-lg font-semi text-accentGreenLight">
                     <li className="tab"><a href="/travel">Travel</a></li>
-                    <li className="tab"><a href="/order">Order</a></li>
+                    <li className="tab"><Link href="/order">Order</Link></li>
                 </ul>
                 <button className={`${isLoggedIn ? 'hidden' : ''} py-2 px-8 border-[1.5px] border-solid border-accentGreenLight rounded-lg font-bold text-accentGreenLight hover:bg-accentGreenLight hover:text-white transition-all ease-in duration-200`} onClick={toggleSignin}>Sign in</button>
                 <div className={`flex items-center h-fit gap-2 cursor-pointer rounded-full ease-in-out duration-300 hover:bg-accentPurpleExtralight pr-4 ${isLoggedIn ? '' : 'hidden'}`} onClick={toggleSidebar}>
@@ -67,7 +68,7 @@ const Navbar = () => {
             </div>
             <ul className="flex justify-center w-full mt-3 gap-4 text-xl font-semi text-accentGreenLight md:hidden">
                 <li className="tab"><a href="/travel">Travel</a></li>
-                <li className="tab"><a href="/order">Order</a></li>
+                <li className="tab"><Link href="/order">Order</Link></li>
             </ul>
             <div className={`fixed z-20 top-2 right-0 h-[95%] w-[80%] max-w-[300px] glass shadow-lg border-t-[1.5px] border-b-[1.5px] border-l-[1.5px] border-accentGreenLight rounded-l-2xl transform  ${isSidebarOpen ? 'translate-x-0' : 'translate-x-full'} transition-transform ease-in-out duration-300`}>
                 <button className="absolute top-4 right-4" onClick={toggleSidebar}><Image width={25} height={25} src='/images/Close.png'/></button>
@@ -99,7 +100,7 @@ const Navbar = () => {
                             </div>
                             <button className="button-green" type="submit">Login</button>
                             <div className="flex justify-center text-sm gap-1">
-                                <p>Don't have an Account?</p>
+                                <p>Don&apos;t have an Account?</p>
                                 <span className="font-bold text-accentGreen cursor-pointer" onClick={toggleSignup}>Sign up</span>
                             </div>
                             <div className="flex flex-col items-center w-full gap-2">
